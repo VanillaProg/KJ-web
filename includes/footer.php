@@ -12,9 +12,9 @@
             <div>
                 <h4>Follow</h4>
                 <div class="footer-social">
-                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
-                    <a href="#"><i class="fa-brands fa-facebook"></i></a>
-                    <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+                    <a href="#" aria-label="Follow us on Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" aria-label="Follow us on Facebook"><i class="fa-brands fa-facebook"></i></a>
+                    <a href="#" aria-label="Follow us on LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
                 </div>
             </div>
         </div>
